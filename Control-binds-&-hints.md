@@ -1,3 +1,5 @@
+[← Control file format](https://github.com/Gratt-5r2/zGamePad/wiki/Control-file-format)
+
 A bind is a prescription of an event that includes emulation object and conditions. Hints are part of the bind.\
 The general structure of the bind starts with the word `KeyRecord` and has the following format:
 ```
