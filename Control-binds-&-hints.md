@@ -33,9 +33,9 @@ If the value is `empty`, then bind will work only the once time as the player ho
 - Help - name of the text string with a hint which will be displayed when the `Conditions` are met.
 
 
-- [gamepad keys]         - 
-- [engine logical keys]  - 
-- [engine absolute keys] - 
-- [logical functions]    - 
+- [gamepad keys]         - [list of the keys](https://github.com/Gratt-5r2/zGamePad/wiki/Gamepad-keys)
+- [engine logical keys]  - [list of the keys](https://github.com/Gratt-5r2/zGamePad/wiki/Engine-logical-keys)
+- [engine absolute keys] - [list of the keys](https://github.com/Gratt-5r2/zGamePad/wiki/Engine-absolute-keys)
+- [logical functions]    - [list of the functions](https://github.com/Gratt-5r2/zGamePad/wiki/Logical-functions)
 
 All operators are optional! This means if bind should only show a hint, it doesn 't have to contain `Combination`.
