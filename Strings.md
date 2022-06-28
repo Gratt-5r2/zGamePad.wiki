@@ -23,3 +23,4 @@ String remove_weapon
 ```
 
 The language in the tag matches the language in SystemPack.ini.
+If the file does not contain the user's language, English will be taken by default. If there is no English, then the first one.
