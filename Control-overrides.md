@@ -6,7 +6,7 @@ Format:
 ```
 KeyDisable [fileName].[Id]
 ```
-- `fileName` is a name of the short target file name without extension
+- `fileName` is a short name without extension of the target file
 - `id` is a key of the bind.
 
 
