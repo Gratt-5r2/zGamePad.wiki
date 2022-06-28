@@ -1,0 +1,41 @@
+A bind is a prescription of an event that includes emulation object and conditions. Hints are part of the bind.\
+The general structure of the bind starts with the word `KeyRecord` and has the following format:
+```
+KeyRecord [modifier]
+  Id          [key name]
+  Combination [gamepad keys]
+  Emulation   [engine logical and absolute keys]
+  Condition   [engine logical, absolute keys or logical functions]
+  Help        [name of the hint]
+```
+Example:
+```
+KeyRecord
+  Id          StopUsingPicklock
+  Combination JOY_B
+  Emulation   KEY_DOWN
+  Condition   Cond_InterfaceIsOpen, Cond_UsesPicklock, !JOY_B
+
+KeyRecord Toggled
+  Id          ReturnToHumanForm
+  Combination JOY_A
+  Emulation   KEY_RETURN
+  Condition   Cond_InTransformation
+  Help        end_transform
+```
+- Id - register your key so that other users can override it.
+- [modifier] - is a special key which can be empty, or take the value `toggled`.\
+If the value is empty, then bind will work as long as the player holds down the specified buttons.\
+If the value is `empty`, then bind will work only the once time as the player holds down the specified buttons.
+- Combination - these are the gamepad buttons that the player must hold to activate the bind.
+- Emulation - which buttons will be emulated. You can specify absolute buttons, or that are defined in the game settings (logical).
+- Condition - under what conditions the bind can be activated. To invert condition, use the operator `!` before the operand (`!Cond_IsOverlayTop`, `!JOY_B`)
+- Help - name of the text string with a hint which will be displayed when the `Conditions` are met.
+
+
+- [gamepad keys]         - 
+- [engine logical keys]  - 
+- [engine absolute keys] - 
+- [logical functions]    - 
+
+All operators are optional! This means if bind should only show a hint, it doesn 't have to contain `Combination`.
