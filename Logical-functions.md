@@ -27,13 +27,13 @@ Cond_IsPlayerTalking  - player is talking to someone
 Cond_InterfaceIsOpen  - open any interface element
 Cond_HasLeftContainer - the left container is open (chest, plunder, trader)
 Cond_UsesPicklock     - player picks the lock now
-Cond_IsOnTrade        - player is trading now the top\
-Cond_IsOverlayTop     - gamepad overlay object is open in the top\
-Cond_IsMenuTop        - game menu is open in the top\
-Cond_OnSpellBook      - magic selection ring is active\
-Cond_IsPlayerTalking  - player is talking to someone\
-Cond_InterfaceIsOpen  - open any interface element\
-Cond_HasLeftContainer - the left container is open (chest, plunder, trader)\
-Cond_UsesPicklock     - player picks the lock now\
+Cond_IsOnTrade        - player is trading now the top
+Cond_IsOverlayTop     - gamepad overlay object is open in the top
+Cond_IsMenuTop        - game menu is open in the top
+Cond_OnSpellBook      - magic selection ring is active
+Cond_IsPlayerTalking  - player is talking to someone
+Cond_InterfaceIsOpen  - open any interface element
+Cond_HasLeftContainer - the left container is open (chest, plunder, trader)
+Cond_UsesPicklock     - player picks the lock now
 Cond_IsOnTrade        - player is trading now
 ```
