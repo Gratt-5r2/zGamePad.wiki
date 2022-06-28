@@ -1,3 +1,6 @@
+[← Home](https://github.com/Gratt-5r2/zGamePad/wiki)\
+[← Control binds & hints](https://github.com/Gratt-5r2/zGamePad/wiki/Control-binds-&-hints)
+
 ```
 Cond_FightMode        - player in the fight mode
 Cond_FightModeMelee   - player in the melee fight mode
