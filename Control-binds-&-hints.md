@@ -22,6 +22,12 @@ KeyRecord Toggled
   Emulation   KEY_RETURN
   Condition   Cond_InTransformation
   Help        end_transform
+
+KeyRecord
+  Id          QuickRingSelectSlot
+  Combination JOY_RSTICK_FULL
+  Condition   !Cond_InventoryIsOpen, Cond_IsOverlayTop
+  Help        focus_item
 ```
 - Id - register your key so that other users can override it.
 - [modifier] - is a special key which can be empty, or take the value `toggled`.\
