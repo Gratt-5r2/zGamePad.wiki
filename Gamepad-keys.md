@@ -1,4 +1,4 @@
-[← Home](https://github.com/Gratt-5r2/zGamePad/wiki)
+[← Home](https://github.com/Gratt-5r2/zGamePad/wiki)\
 [← Control binds & hints](https://github.com/Gratt-5r2/zGamePad/wiki/Control-binds-&-hints)
 
 ```
