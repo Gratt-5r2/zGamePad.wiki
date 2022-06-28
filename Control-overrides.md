@@ -1,3 +1,5 @@
+[← Control file format](https://github.com/Gratt-5r2/zGamePad/wiki/Control-file-format)
+
 If you want to change or remove binds from another controls file, use `KeyDisable` word.
 
 Format:
