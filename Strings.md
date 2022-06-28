@@ -1,6 +1,6 @@
 [← Control file format](https://github.com/Gratt-5r2/zGamePad/wiki/Control-file-format)
 
-Strings are used to build interactive hints. Those should be defined at the top of the file. To define a string, use the keyword `String`. Strings have the following format:
+Strings are used in interactive hints. Those should be defined at the top of the file. To define a string, use the keyword `String`. Strings have the following format:
 ```
 String [name]
   [langTag] [text]
