@@ -1,3 +1,5 @@
+[← Control file format](https://github.com/Gratt-5r2/zGamePad/wiki/Control-file-format)
+
 ### Regions 
 If you use Notepad++, you can split file into blocks that can be collapsed. To create a region, use directive `#region name` `#endregion`. For example:
 ```
